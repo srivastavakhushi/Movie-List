@@ -1,15 +1,16 @@
-import './App.css';
+import './CSS/App.css';
 import MovieCard from './components/MovieCard';
 import Favorites from './pages/Favorites';
 import Home from './pages/Home';
 import {Routes,Route} from 'react-router-dom'
 import NavBar from './components/NavBar';
+import { MovieProvider } from './contexts/MovieContexts';
 // JSX basically means JavaScript + HTML
 
 function App() { // App is the name of our component
 
   return (
-    <div>
+    <MovieProvider>
       <NavBar/>
     <main className='main-content'>
       <Routes>
@@ -17,7 +18,7 @@ function App() { // App is the name of our component
         <Route path="favorites" element={<Favorites> </Favorites>}></Route>
       </Routes>
     </main>
-    </div>
+    </MovieProvider>
   );
 }
 export default App;

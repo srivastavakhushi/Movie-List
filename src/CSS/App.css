@@ -3,6 +3,7 @@
   padding: 2rem;
   box-sizing: border-box;
   width: 100%;
+  /* Remove max-width and margin - let child components control width */
   display: flex;
   flex-direction: column;
 }
